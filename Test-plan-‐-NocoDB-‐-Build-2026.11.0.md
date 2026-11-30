@@ -21,7 +21,7 @@ Testing and documentation maintenance are handled by a single QA engineer. The p
 
 * Any paid corporate features
 
-* Load testing, stress testing, security testing, and localization
+* Load testing, stress testing, and localization
 
 * Integrations with third-party services (vaults, external databases, SSO)
 
