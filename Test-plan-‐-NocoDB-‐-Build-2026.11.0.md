@@ -26,7 +26,8 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 * **Workbook sheets:** divided into the test cases themselves and a traceability matrix (or checklist/summary).
 * **Test case ID format:** `TC-01`, `TC-02`, etc.
 
-### Test Case Attributes
+**Test Case Attributes**
+
 * **Mandatory columns:** `ID` / `MODULE` / `TITLE` / `PRIORITY` / `PRECONDITION` / `STEPS` / `EXPECTED RESULT` / `ACTUAL RESULT` / `STATUS` / `VERSION`
 * **Priority values:** `Highest` / `High` / `Medium` / `Low`
 * **Status values:** `Passed` / `Failed` / `In Progress`
