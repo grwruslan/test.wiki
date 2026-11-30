@@ -30,8 +30,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 * **Mandatory columns:** `ID` / `MODULE` / `TITLE` / `PRIORITY` / `PRECONDITION` / `STEPS` / `EXPECTED RESULT` / `ACTUAL RESULT` / `STATUS` / `VERSION`
 * **Priority values:** `Highest` / `High` / `Medium` / `Low`
 * **Status values:** `Passed` / `Failed` / `In Progress`
-
-### Version Handling Policy
+_Version Handling Policy_
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
 
 ### Bug Reporting Instructions
