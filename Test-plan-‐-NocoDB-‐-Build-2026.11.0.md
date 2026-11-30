@@ -21,16 +21,16 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 ### Test Case Instructions
 
 **Storage Structure in the Repository**
-* **One test suite per module:** stored as a single `.xlsx` file.
-* **Suite naming convention:** `TC_<Module_Name>_<App_Name>.xlsx` (e.g., `TC_Formulas_and_Rollups_NocoDB.xlsx`).
-* **Workbook sheets:** divided into the test cases themselves and a traceability matrix (or checklist/summary).
-* **Test case ID format:** `TC-01`, `TC-02`, etc.
+* One test suite per module:** stored as a single `.xlsx` file.
+* Suite naming convention:** `TC_<Module_Name>_<App_Name>.xlsx` (e.g., `TC_Formulas_and_Rollups_NocoDB.xlsx`).
+* Workbook sheets:** divided into the test cases themselves and a traceability matrix (or checklist/summary).
+* Test case ID format:** `TC-01`, `TC-02`, etc.
 
 **Test Case Attributes**
 
-* **Mandatory columns:** `ID` / `MODULE` / `TITLE` / `PRIORITY` / `PRECONDITION` / `STEPS` / `EXPECTED RESULT` / `ACTUAL RESULT` / `STATUS` / `VERSION`
-* **Priority values:** `Highest` / `High` / `Medium` / `Low`
-* **Status values:** `Passed` / `Failed` / `In Progress`
+* Importand columns:** `ID` / `MODULE` / `TITLE` / `PRIORITY` / `PRECONDITION` / `STEPS` / `EXPECTED RESULT` / `ACTUAL RESULT` / `STATUS` / `VERSION`
+* Priority values:** `Highest` / `High` / `Medium` / `Low`
+* Status values:** `Passed` / `Failed` / `In Progress`
 
 **Version Handling Policy**
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
