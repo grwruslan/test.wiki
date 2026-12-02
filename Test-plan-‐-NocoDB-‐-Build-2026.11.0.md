@@ -36,12 +36,26 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
 
 ### Bug Reporting Instructions
+**Where Bugs Are Reported**
+All confirmed defects discovered during testing are logged directly in the official **NocoDB GitHub repository** (`nocodb/nocodb => Issues => New Issue => Bug Report`), rather than in this QA repository.
+
+**Pre-Submission Checks**
+1. **Reproduce twice:** Verify that the issue is consistently reproducible on a clean table/formula setup in build `2026.11.0`.
+2. **Isolate the cause:** Confirm the failure is not caused by invalid formula syntax or misconfigured field types.
+3. **Search for duplicates:** Search existing open and active Issues in `nocodb/nocodb` using keywords (module name, function name, error message) before creating a new ticket.
+
+**Bug Report Template & Required Information**
 When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` => **Issues** => **Bug Report**), complete the following fields from their official form:
 
-* **Add a title:** Concise, specific summary including the affected module  
-  *(e.g., `[Formulas & Rollups] Rollup aggregation returns blank when linked record contains NULL values`)*.
-* **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and active Issues.
-* **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), 
-* **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic.
-* **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
-* **Attachments:** Cropped screenshot highlighting the issue, short screen recording (for UI/rendering bugs), or browser console / network logs.
+- **Add a title:** Add a short title containing the module name and a brief, concise description of the error: `[Module] - Brief description`  
+  *(e.g., `[Formulas & Rollups] - Rollup aggregation returns blank when linked record contains NULL values`)*.
+- **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and active Issues.
+- **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), ending with what actually happens.
+- **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic.
+- **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
+- **Attachments:** Cropped screenshot highlighting the issue, short screen recording (for UI/rendering bugs), or browser console / network logs.
+
+**Linking Defects to Test Documentation**
+After submitting an issue to `nocodb/nocodb`:
+1. Set the test case status to `Failed` in the corresponding `.xlsx` test suite.
+2. Record the direct URL to the GitHub Issue (e.g., `https://github.com/nocodb/nocodb/issues/<number>`) in the `ACTUAL RESULT` or notes column for traceability and future retesting.
