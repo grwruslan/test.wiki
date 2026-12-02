@@ -40,7 +40,7 @@ When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` 
 
 * **Add a title:** Concise, specific summary including the affected module  
   *(e.g., `[Formulas & Rollups] Rollup aggregation returns blank when linked record contains NULL values`)*.
-* **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and closed Issues.
+* **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and active Issues.
 * **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), 
 * **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic.
 * **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
