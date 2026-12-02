@@ -6,7 +6,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 * Testing positive and negative scenarios involving data, the interface, and role-based access rights within the target module.
 * Development of a checklist and test cases in accordance with the repository standard, with test run results recorded for build `2026.11.0`.
 
-### In Scope Components
+### In Scope Module
 **Formulas & Rollups**
 
 ### Out of Scope
