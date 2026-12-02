@@ -36,4 +36,12 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
 
 ### Bug Reporting Instructions
-*(To be completed)*
+When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` => **Issues** => **Bug Report**), complete the following fields from their official form:
+
+* **Add a title:** Concise, specific summary including the affected module  
+  *(e.g., `[Formulas & Rollups] Rollup aggregation returns blank when linked record contains NULL values`)*.
+* **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and closed Issues.
+* **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), 
+* **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic.
+* **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
+* **Attachments:** Cropped screenshot highlighting the issue, short screen recording (for UI/rendering bugs), or browser console / network logs.
