@@ -23,7 +23,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 **Storage Structure in the Repository**
 * **One test suite per module:** stored as a single `.xlsx` file.
 * **Suite naming convention:** `TC_<Module_Name>_<App_Name>.xlsx` (e.g., `TC_Formulas_and_Rollups_NocoDB.xlsx`).
-* **Workbook sheets:** divided into the test cases themselves and a traceability matrix (or checklist/summary).
+* **Workbook sheets:** divided into the test cases themselves and a traceability matrix.
 * **Test case ID format:** `TC-01`, `TC-02`, etc.
 
 **Test Case Attributes**
