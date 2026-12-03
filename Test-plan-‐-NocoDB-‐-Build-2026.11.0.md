@@ -16,7 +16,26 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 * Integrations with third-party services (vaults, external databases, SSO).
 
 ### Setup Instructions
-*(To be completed)*
+**Prerequisites**
+* **Supported OS:** Windows 10/11 (x64) or Linux (Ubuntu / Debian-based distributions)
+* **Runtime / Container Engine:** Docker Engine / Docker Desktop *(recommended)* OR Node.js (LTS)
+* **Browser:** Latest version of Google Chrome, Mozilla Firefox, or Microsoft Edge
+* **Target Application Build:** NocoDB `2026.11.0`
+
+---
+
+**Installation & Environment Deployment**
+
+**1. Deployment via Docker (Windows & Linux)**
+Docker is the primary deployment method to ensure consistent environment behavior across Windows (PowerShell / Windows Terminal with Docker Desktop) and Linux (Bash).
+
+1. **Pull and run NocoDB (`2026.11.0`) with SQLite:**
+   ```bash
+   docker run -d \
+     --name nocodb-qa \
+     -v "$(pwd)"/nocodb_data:/usr/app/data/ \
+     -p 8080:8080 \
+     nocodb/nocodb:2026.11.0
 
 ### Test Case Instructions
 
