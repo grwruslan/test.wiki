@@ -26,7 +26,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 
 **Installation & Environment Deployment**
 
-**1. Deployment via Docker (Windows & Linux)**
+**Deployment via Docker (Windows & Linux)**
 Docker is the primary deployment method to ensure consistent environment behavior across Windows (PowerShell / Windows Terminal with Docker Desktop) and Linux (Bash).
 
 **Pull and run NocoDB (`2026.11.0`) with SQLite (Linux Bash / Windows PowerShell):**
