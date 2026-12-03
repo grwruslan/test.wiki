@@ -26,13 +26,18 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 
 **Installation & Environment Deployment**
 
-**Deployment via Docker (Windows & Linux)**
-Docker is the primary deployment method to ensure consistent environment behavior across Windows (PowerShell / Windows Terminal with Docker Desktop) and Linux (Bash).
+**1. Local Deployment via Docker (Manual QA & Test Debugging)**
+Docker is used locally across Windows (PowerShell / Windows Terminal with Docker Desktop) and Linux (Bash) to run manual checklists, reproduce defects, and debug automated tests.
 
 **Pull and run NocoDB (`2026.11.0`) with SQLite (Linux Bash / Windows PowerShell):**
-   ```
-   docker run -d --name nocodb-qa -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
-   ```
+```
+docker run -d --name nocodb-qa -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
+```
+
+**2. CI Execution (GitHub Actions)**
+Automated test suites (`pytest-playwright` for UI and `newman` for Postman API collections) execute automatically in GitHub Actions against an ephemeral NocoDB `2026.11.0` container spun up during the workflow run.
+
+---
 
 ### Test Data
 - **Accounts:**
@@ -44,7 +49,7 @@ Docker is the primary deployment method to ensure consistent environment behavio
   - `qa_projects` *(parent table — Rollup fields and aggregated metrics)*
   - `qa_tasks` *(child table — source fields and Formula fields, linked to `qa_projects`)*
 - **Automation Mapping (`pytest-playwright` & `newman`):**
-  - Keep non-secret defaults in `.env.example` / Postman environment JSON and inject credentials or overrides in GitHub Actions via `env` / `secrets`.
+  - Store these static test credentials and entity names directly in `.env.example` and the Postman environment JSON as ready-to-use defaults for both local runs and GitHub Actions workflows.
 
 ### Test Case Instructions
 
