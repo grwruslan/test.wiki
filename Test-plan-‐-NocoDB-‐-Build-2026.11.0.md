@@ -32,7 +32,7 @@ Docker is the primary deployment method to ensure consistent environment behavio
 **Pull and run NocoDB (`2026.11.0`) with SQLite (Linux Bash / Windows PowerShell):**
    ```
    docker run -d --name nocodb-qa -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
-
+   ```
 ### Test Case Instructions
 
 **Storage Structure in the Repository**
