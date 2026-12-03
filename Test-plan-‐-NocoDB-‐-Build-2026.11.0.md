@@ -18,8 +18,8 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 ### Setup Instructions
 **Prerequisites**
 - **Supported OS:** Windows 10/11 (x64) or Linux (Ubuntu / Debian-based distributions)
-- **Runtime / Container Engine:** Docker Engine / Docker Desktop *(recommended)* OR Node.js (LTS)
-- **Browser:** Latest version of Google Chrome, Mozilla Firefox, or Microsoft Edge
+- **Runtime / Container Engine:** Docker Engine / Docker Desktop
+- **Browser:** Latest version of Firefox, Chrome, or Edge
 - **Target Application Build:** NocoDB `2026.11.0`
 
 ---
