@@ -1,6 +1,8 @@
 ### Description
 This test plan outlines the approach, scope, and guidelines for managing test documentation for the **NocoDB** web application (targeting version **2026.11.0** and building upon the existing test base). Testing and documentation maintenance are handled by a single QA engineer. The primary focus is on create the checklist and the set of test cases maintained in `.xlsx` format within the QA repository without diverting effort toward secondary modules..
 
+---
+
 ### In Scope
 * Functional and regression testing of the selected module (including release `2026.11.0` updates within that module).
 * Testing positive and negative scenarios involving data, the interface, and role-based access rights within the target module.
@@ -9,11 +11,15 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 ### In Scope Module
 **Formulas & Rollups**
 
+---
+
 ### Out of Scope
 * Modules and functions not included in `In Scope Components`.
 * Any paid corporate or Enterprise-only features.
 * Load testing, stress testing, and localization.
 * Integrations with third-party services (vaults, external databases, SSO).
+
+---
 
 ### Setup Instructions
 **Prerequisites**
@@ -21,8 +27,6 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 - **Runtime / Container Engine:** Docker Engine / Docker Desktop
 - **Browser:** Latest version of Firefox, Chrome, or Edge
 - **Target Application Build:** NocoDB `2026.11.0`
-
----
 
 **Installation & Environment Deployment**
 
@@ -49,6 +53,8 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 - **Automation Mapping (`pytest-playwright` & `newman`):**
   - Store these static test credentials and entity names directly in `.env.example` and the Postman environment JSON as ready-to-use defaults for both local runs and GitHub Actions workflows.
 
+---
+
 ### Test Case Instructions
 
 **Storage Structure in the Repository**
@@ -65,6 +71,8 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Version Handling Policy**
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
+
+---
 
 ### Bug Reporting Instructions
 **Where Bugs Are Reported**
