@@ -36,8 +36,8 @@ Docker is the primary deployment method to ensure consistent environment behavio
 
 ### Test Data
 - **Accounts:**
-  - **Owner:** `qa-owner-formulas@example.test` / `QaOwner_2026_Test!` *(full access to create, edit, and delete Formula and Rollup fields)*
-  - **Viewer:** `qa-viewer-formulas@example.test` / `QaViewer_2026_Test!` *(read-only access to verify calculated Formula and Rollup values)*
+  - **Owner:** `XXXXX` / `XXXXX!` *(full access to create, edit, and delete Formula and Rollup fields)*
+  - **Viewer:** `XXXXX` / `XXXXX` *(read-only access to verify calculated Formula and Rollup values)*
 - **Project / Base:**
   - `qa_formulas_rollups_base`
 - **Tables:**
