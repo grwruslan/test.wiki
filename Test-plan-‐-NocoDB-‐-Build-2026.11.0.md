@@ -33,6 +33,19 @@ Docker is the primary deployment method to ensure consistent environment behavio
    ```
    docker run -d --name nocodb-qa -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
    ```
+
+### Test Data
+- **Accounts:**
+  - **Owner:** `qa-owner-formulas@example.test` / `QaOwner_2026_Test!` *(full access to create, edit, and delete Formula and Rollup fields)*
+  - **Viewer:** `qa-viewer-formulas@example.test` / `QaViewer_2026_Test!` *(read-only access to verify calculated Formula and Rollup values)*
+- **Project / Base:**
+  - `qa_formulas_rollups_base`
+- **Tables:**
+  - `qa_projects` *(parent table — Rollup fields and aggregated metrics)*
+  - `qa_tasks` *(child table — source fields and Formula fields, linked to `qa_projects`)*
+- **Automation Mapping (`pytest-playwright` & `newman`):**
+  - Keep non-secret defaults in `.env.example` / Postman environment JSON and inject credentials or overrides in GitHub Actions via `env` / `secrets`.
+
 ### Test Case Instructions
 
 **Storage Structure in the Repository**
