@@ -74,7 +74,7 @@ When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` 
 - **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
 - **Attachments:** Cropped screenshot highlighting the issue, short screen recording (for UI/rendering bugs), or browser console / network logs.
 
-**Linking Defects to Test Documentation**
+**Linking Defects to Test Case**
 After submitting an issue to `nocodb/nocodb`:
 1. Set the test case status to `Failed` in the corresponding `.xlsx` test suite.
 2. Record the direct URL to the GitHub Issue (e.g., `https://github.com/nocodb/nocodb/issues/<number>`) in the `ACTUAL RESULT` or notes column for traceability and future retesting.
