@@ -4,9 +4,11 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 ---
 
 ### In Scope
-* Functional and regression testing of the selected module (including release `2026.11.0` updates within that module).
-* Testing positive and negative scenarios involving data, the interface, and role-based access rights within the target module.
-* Development of a checklist and test cases in accordance with the repository standard, with test run results recorded for build `2026.11.0`.
+* Functional and regression testing of the Formula and Rollup field components within the Table (Grid View) module (including release 2026.11.0 updates).
+* Verification of Formula creation, syntax validation, mathematical/string/date/logical expressions, and automatic recalculation upon source data updates.
+* Verification of Rollup field configuration over linked records (`Link to Another Record`) and aggregation functions (`SUM`, `COUNT`, `AVG`, `MIN`, `MAX`, etc.), including handling of empty/`NULL` values.
+* Testing positive and negative scenarios involving data types, UI behavior, and role-based access rights (`Owner` vs. `Viewer`) for Formula and Rollup columns.
+* Development of a checklist and test cases in accordance with the repository standard, with test run results recorded for build 2026.11.0.
 
 ### In Scope Module
 **Table**
