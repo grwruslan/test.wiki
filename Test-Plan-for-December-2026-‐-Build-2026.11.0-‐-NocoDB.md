@@ -9,7 +9,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 * Development of a checklist and test cases in accordance with the repository standard, with test run results recorded for build `2026.11.0`.
 
 ### In Scope Module
-**Formulas & Rollups**
+**Table**
 
 ---
 
