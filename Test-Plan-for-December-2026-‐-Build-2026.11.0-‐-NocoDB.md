@@ -14,7 +14,7 @@ This test plan outlines the approach, scope, and guidelines for managing test do
 ---
 
 ### Out of Scope
-* Modules and functions not included in `In Scope Components`.
+* Modules and functions not included in `In Scope Module`.
 * Any paid corporate or Enterprise-only features.
 * Load testing, stress testing, and localization.
 * Integrations with third-party services (vaults, external databases, SSO).
