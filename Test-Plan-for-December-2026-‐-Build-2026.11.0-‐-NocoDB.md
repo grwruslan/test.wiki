@@ -81,7 +81,7 @@ All confirmed defects discovered during testing are logged directly in the offic
 **Pre-Submission Checks**
 1. **Reproduce twice:** Verify that the issue is consistently reproducible on a clean table/formula setup in build `2026.11.0`.
 2. **Isolate the cause:** Confirm the failure is not caused by invalid formula syntax or misconfigured field types.
-3. **Search for duplicates:** Search existing open and active Issues in `nocodb/nocodb` using keywords (module name, function name, error message) before creating a new ticket.
+3. **Search for duplicates:** Search existing open and active Issues in [nocodb/nocodb Issues](https://github.com/nocodb/nocodb/issues) using keywords (module name, function name, error message) before creating a new ticket.
 
 **Bug Report Template & Required Information**
 When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` => **Issues** => **Bug Report**), complete the following fields from their official form:
