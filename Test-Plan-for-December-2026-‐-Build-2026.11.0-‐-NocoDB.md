@@ -91,7 +91,7 @@ When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` 
 - **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and active Issues.
 - **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), ending with what actually happens.
 - **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic, contrasted with the actual result observed.
-- **Project Details:** Click the `…` button next to the base in the left sidebar of NocoDB, select **Copy Base Info**, and paste the generated block directly into this field.
+- **Project Details:** Fill out the environment fields from the GitHub issue template using your Docker setup details (`NocoDB used as docker: true`, `NocoDB version: 2026.11.0`, `Database used in NC_DB URL: sqlite3`, `Project was created by clicking: New Project`, `Database on which spreadsheet is created: sqlite3`, `OS on which NocoDB is running: Linux (Docker container)`, plus `Node.js version` / `Database version` if applicable).
 - **Attachments:** Cropped screenshot highlighting the issue, short screen recording (for UI/rendering bugs), or browser console / network logs.
 
 **Linking Defects to Test Case**
