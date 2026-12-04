@@ -59,7 +59,7 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Storage Structure in the Repository**
 * **One test suite per module:** stored as a single `.xlsx` file.
-* **Suite naming convention:** `TC_<Module_Name>_<App_Name>.xlsx` (e.g., `TC_Formulas_and_Rollups_NocoDB.xlsx`).
+* **Suite naming convention:** `TS_<Module_Name>_<App_Name>.xlsx` (e.g., `TS_Formulas_and_Rollups_NocoDB.xlsx`).
 * **Workbook sheets:** divided into the test cases themselves and a traceability matrix.
 * **Test case ID format:** `TC-01`, `TC-02`, etc.
 
