@@ -87,7 +87,7 @@ All confirmed defects discovered during testing are logged directly in the offic
 When opening a bug report in the official NocoDB issue tracker (`nocodb/nocodb` => **Issues** => **Bug Report**), complete the following fields from their official form:
 
 - **Add a title:** Add a short title containing the module name and a brief, concise description of the error: `[Module] - Brief description`  
-  *(e.g., `[Formulas & Rollups] - Rollup aggregation returns blank when linked record contains NULL values`)*.
+  *(e.g., `[Table] - Rollup aggregation returns blank when linked record contains NULL values`)*.
 - **Duplicate confirmation checkbox:** Check *"Please confirm that the bug report does not already exist"* after searching existing open and active Issues.
 - **Steps to reproduce:** Minimal, numbered sequence of actions leading to the defect (including precondition, field types, and formula expression), ending with what actually happens.
 - **Desired Behavior:** Clear and concise description of what should happen according to NocoDB documentation or expected logic, contrasted with the actual result observed.
