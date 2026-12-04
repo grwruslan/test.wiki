@@ -35,7 +35,7 @@ Docker is used locally across Windows (PowerShell / Windows Terminal with Docker
 
 **Pull and run NocoDB (`2026.11.0`) with SQLite (Linux Bash / Windows PowerShell):**
 ```
-docker run -d --name nocodb-qa -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
+docker run -d --name nocodb-2026-11-0 -v nocodb_qa_data:/usr/app/data/ -p 8080:8080 nocodb/nocodb:2026.11.0
 ```
 
 **2. CI Execution (GitHub Actions)**
