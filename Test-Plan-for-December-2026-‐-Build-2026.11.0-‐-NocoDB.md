@@ -67,7 +67,7 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Test Case Attributes**
 
-* **Important columns:** `ID` / `MODULE` / `TITLE` / `PRIORITY` / `PRECONDITION` / `STEPS` / `EXPECTED RESULT` / `ACTUAL RESULT` / `STATUS` / `VERSION`
+* **Important columns:** `ID` / `Module` / `Description` / `Priority` / `Precondition` / `Steps` / `Expected result` / `Actual result` / `Status` / `Version`
 * **Priority values:** `Highest` / `High` / `Medium` / `Low`
 * **Status values:** `Passed` / `Failed` / `In Progress`
 
