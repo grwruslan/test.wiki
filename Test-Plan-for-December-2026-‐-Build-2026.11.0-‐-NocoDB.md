@@ -44,7 +44,9 @@ docker run -d --name nocodb-2026-11-0 -v nocodb_qa_data:/usr/app/data/ -p 8080:8
 Automated test suites (`pytest-playwright` for UI and `newman` for Postman API collections) execute automatically in GitHub Actions against an ephemeral NocoDB `2026.11.0` container spun up during the workflow run.
 
 **Test Data**
+
 **Create Accounts, Projects, and Tables**
+
 - **Accounts:**
   - **Owner:** `owner@test.qa` / `123456` *(full access to create, edit, and delete Formula and Rollup fields)*
   - **Viewer:** `viewer@test.qa` / `123456` *(read-only access to verify calculated Formula and Rollup values)*
