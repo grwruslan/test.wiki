@@ -48,8 +48,8 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 **Create Accounts, Projects, and Tables with such data:**
 
 - **Accounts:**
-  - **Owner:** `owner@test.qa` / `123456` *(full access to create, edit, and delete Formula and Rollup fields)*
-  - **Viewer:** `viewer@test.qa` / `123456` *(read-only access to verify calculated Formula and Rollup values)*
+  - **Owner:** `owner@test.qa` / `12345678` *(full access to create, edit, and delete Formula and Rollup fields)*
+  - **Viewer:** `viewer@test.qa` / `12345678` *(read-only access to verify calculated Formula and Rollup values)*
 - **Project / Base:**
   - `qa_formulas_rollups_base`
 - **Tables:**
