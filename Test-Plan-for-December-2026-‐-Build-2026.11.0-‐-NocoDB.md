@@ -43,6 +43,9 @@ docker run -d --name nocodb-2026-11-0 -v nocodb_qa_data:/usr/app/data/ -p 8080:8
 **2. CI Execution (GitHub Actions)**
 Automated test suites (`pytest-playwright` for UI and `newman` for Postman API collections) execute automatically in GitHub Actions against an ephemeral NocoDB `2026.11.0` container spun up during the workflow run.
 
+- **Test File Naming (`pytest-playwright`):**
+  - Place automated UI test files under `test_<TS>-<Module_Name>-<App_Name>.py` (e.g., `test_TS-Table-NocoDB.py`) and prefix test functions with `test_`.
+
 **Test Data**
 
 **Create Accounts, Projects, and Tables with such data:**
