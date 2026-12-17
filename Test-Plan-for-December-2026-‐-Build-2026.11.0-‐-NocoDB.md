@@ -55,6 +55,11 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 - **Tables:**
   - `qa_projects` *(parent table — Rollup fields and aggregated metrics)*
   - `qa_tasks` *(child table — source fields and Formula fields, linked to `qa_projects`)*
+
+**Environment**
+
+**Setting up automation frameworks and software for API:**
+
 - **Automation Mapping (`pytest-playwright` & `newman`):**
   - Store these static test credentials and entity names directly in `.env.example` and the Postman environment JSON as ready-to-use defaults for both local runs and GitHub Actions workflows.
 - **Test File Naming (`pytest-playwright`):**
