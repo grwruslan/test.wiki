@@ -65,7 +65,7 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 - **Test File Naming (`pytest-playwright`):**
   - Place automated UI test files under `test_<id_test_case>_<module_name>_<app_name>.py` (e.g., `test_tc_01_sign_up_nocodb.py`) and prefix test functions with `test_`.
 - **API Collection & Environment Naming (`newman`):**
-  - Split exported Postman collections into separate files by module using `<module>_<app_name>.postman_collection.json` (e.g., `sign_up_nocodb.postman_collection.json`) and manage variables via `<app_name>.postman_environment.json` (e.g., `nocodb.postman_environment.json`).
+  - Split exported Postman collections by module using `<module>_<app_name>.postman_collection.json` (e.g., `sign_up_nocodb.postman_collection.json`), organize requests inside by action folders (e.g., `owner_registration`), and manage variables via `<app_name>.postman_environment.json` (e.g., `nocodb.postman_environment.json`).
 
 ---
 
