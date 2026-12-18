@@ -53,8 +53,8 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 - **Project / Base:**
   - `qa_formulas_rollups_base`
 - **Tables:**
-  - `qa_projects` *(parent table — Rollup fields and aggregated metrics)*
-  - `qa_tasks` *(child table — source fields and Formula fields, linked to `qa_projects`)*
+  - `qa_projects` *(parent table - Rollup fields and aggregated metrics)*
+  - `qa_tasks` *(child table - source fields and Formula fields, linked to `qa_projects`)*
 
 **Environment**
 
