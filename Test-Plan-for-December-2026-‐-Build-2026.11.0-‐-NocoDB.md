@@ -58,14 +58,14 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Environment**
 
-**Setting up automation frameworks and software for API:**
+**Automation & API configuration:**
 
 - **Automation Mapping (`pytest-playwright` & `newman`):**
-  - Store these static test credentials and entity names directly in `.env.example` and the Postman environment JSON as ready-to-use defaults for both local runs and GitHub Actions workflows.
+  - Store the static test credentials and entity names directly in `.env.example` (as a template for `.env`) and in the Postman environment JSON as ready-to-use defaults for both local runs and GitHub Actions workflows.
 - **Test File Naming (`pytest-playwright`):**
-  - Place automated UI test files under `test_<id_test_case>_<module_name>_<app_name>.py` (e.g., `test_tc_01_sign_up_nocodb.py`) and prefix test functions with `test_`.
+  - Place automated test files under `qa/autotests/` as `test_<id_test_case>_<module>_<app_name>.py` (e.g., `test_tc_01_sign_up_nocodb.py`) and prefix test functions with `test_`.
 - **API Collection & Environment Naming (`newman`):**
-  - Split exported Postman collections by module using `<module>_<app_name>.postman_collection.json` (e.g., `sign_up_nocodb.postman_collection.json`), organize requests inside by action folders (e.g., `owner_registration`), and manage variables via `<app_name>.postman_environment.json` (e.g., `nocodb.postman_environment.json`).
+  - Split exported Postman collections under `qa/api/` by module using `<module>_<app_name>.postman_collection.json` (e.g., `sign_up_nocodb.postman_collection.json`), organize requests inside by action folders (e.g., `owner_registration`), and manage variables via `<app_name>.postman_environment.json` (e.g., `nocodb.postman_environment.json`).
 
 ---
 
