@@ -85,7 +85,7 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 **Version Handling Policy**
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
 
-**Traceability matrix**
+**Traceability Matrix**
 
 * **Purpose:** A static reference map linking functional requirements to their corresponding test cases across modular test suites. Used to verify test coverage and support impact analysis when feature logic changes.
 * **Saving to directory and naming convention:** `qa/` `traceability_matrix-<App_Name>.xlsx` (e.g., `traceability_matrix-NocoDB.xlsx`).
