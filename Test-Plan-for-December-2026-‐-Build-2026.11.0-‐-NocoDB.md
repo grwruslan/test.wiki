@@ -73,8 +73,7 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Storage Structure in the Repository**
 * **One test suite per module:** stored as a single `.xlsx` file.
-* **Suite naming convention:** `TS-<Module_Name>-<App_Name>.xlsx` (e.g., `TS-Table-NocoDB.xlsx`).
-* **Workbook sheets:** divided into the test cases themselves and a traceability matrix.
+* **Saving to directory and suite naming convention:** `qa/test_suites/` `TS-<Module_Name>-<App_Name>.xlsx` (e.g., `TS-Table-NocoDB.xlsx`).
 * **Test case ID format:** `TC-01`, `TC-02`, etc.
 
 **Test Case Attributes**
@@ -85,6 +84,14 @@ Automated test suites (`pytest-playwright` for UI and `newman` for Postman API c
 
 **Version Handling Policy**
 When a new version of NocoDB is released, reference test cases are not cloned into a new file, provided the feature logic remains unchanged; instead, a new test run is recorded in a column corresponding to the current version.
+
+**Traceability matrix**
+
+* **Purpose:** A static reference map linking functional requirements to their corresponding test cases across modular test suites. Used to verify test coverage and support impact analysis when feature logic changes.
+* **Saving to directory and naming convention:** `qa/` `traceability_matrix-<App_Name>.xlsx` (e.g., `traceability_matrix-NocoDB.xlsx`).
+* **Requirement ID format:** `REQ-01`, `REQ-02`, etc.
+* **Important columns:** `ID` / `Description` / `Test case ID / Module Name` *(arranged horizontally as consecutive columns to represent test chains, e.g., `TC-01 / Sign_In`, `TC-45 / WorkSpace`)*.
+* **Maintenance Policy:** The matrix serves strictly as a passive dependency map and is updated only when new test case dependencies are identified during testing or new requirements are added.
 
 ---
 
